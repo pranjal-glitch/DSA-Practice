@@ -18,7 +18,6 @@ public:
             if (power % 2 == 1) {
                 ans *= base;
             }
-
             base *= base;
             power /= 2;
         }
