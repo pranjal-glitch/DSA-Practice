@@ -351,6 +351,7 @@ My daily DSA solutions (C++)
 | [0084-largest-rectangle-in-histogram](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0155-min-stack](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0503-next-greater-element-ii) |
 | [0897-increasing-order-search-tree](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0897-increasing-order-search-tree) |
 | [1021-remove-outermost-parentheses](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
@@ -458,4 +459,8 @@ My daily DSA solutions (C++)
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0912-sort-an-array) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
