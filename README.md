@@ -56,6 +56,7 @@ My daily DSA solutions (C++)
 | [2815-max-pair-sum-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2815-max-pair-sum-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
+| [3379-transformed-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3379-transformed-array) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -298,6 +299,7 @@ My daily DSA solutions (C++)
 | [0258-add-digits](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0258-add-digits) |
 | [2295-replace-elements-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2460-apply-operations-to-an-array) |
+| [3379-transformed-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3379-transformed-array) |
 ## Trie
 |  |
 | ------- |
