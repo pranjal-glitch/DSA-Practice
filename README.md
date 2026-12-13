@@ -40,6 +40,7 @@ My daily DSA solutions (C++)
 | [0525-contiguous-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
+| [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0733-flood-fill) |
 | [0905-sort-array-by-parity](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0905-sort-array-by-parity) |
@@ -131,6 +132,7 @@ My daily DSA solutions (C++)
 | [0229-majority-element-ii](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [0905-sort-array-by-parity](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -416,6 +418,7 @@ My daily DSA solutions (C++)
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0409-longest-palindrome) |
+| [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [1323-maximum-69-number](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1323-maximum-69-number) |
 ## String Matching
 |  |
@@ -444,6 +447,7 @@ My daily DSA solutions (C++)
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1051-height-checker) |
 ## Bubble Sort
