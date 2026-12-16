@@ -57,6 +57,7 @@ My daily DSA solutions (C++)
 | [2815-max-pair-sum-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2815-max-pair-sum-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
 | [3046-split-the-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3046-split-the-array) |
+| [3151-special-array-i](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3151-special-array-i) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3379-transformed-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/3379-transformed-array) |
 ## Depth-First Search
