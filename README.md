@@ -142,6 +142,7 @@ My daily DSA solutions (C++)
 | [0912-sort-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1859-sorting-the-sentence) |
 ## Counting
 |  |
 | ------- |
@@ -227,6 +228,7 @@ My daily DSA solutions (C++)
 | [0409-longest-palindrome](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0409-longest-palindrome) |
 | [1021-remove-outermost-parentheses](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1859-sorting-the-sentence](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1859-sorting-the-sentence) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 ## Dynamic Programming
 |  |
@@ -461,6 +463,7 @@ My daily DSA solutions (C++)
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1051-height-checker) |
+| [1859-sorting-the-sentence](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1859-sorting-the-sentence) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
