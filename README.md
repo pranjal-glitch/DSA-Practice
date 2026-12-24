@@ -42,6 +42,7 @@ My daily DSA solutions (C++)
 | [0560-subarray-sum-equals-k](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0643-maximum-average-subarray-i) |
+| [0697-degree-of-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0697-degree-of-an-array) |
 | [0733-flood-fill](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0733-flood-fill) |
 | [0905-sort-array-by-parity](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [0912-sort-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0912-sort-an-array) |
@@ -120,6 +121,7 @@ My daily DSA solutions (C++)
 | [0525-contiguous-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0697-degree-of-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0697-degree-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2295-replace-elements-in-an-array) |
 | [2815-max-pair-sum-in-an-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2815-max-pair-sum-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/pranjal-glitch/DSA-Practice/tree/master/2965-find-missing-and-repeated-values) |
