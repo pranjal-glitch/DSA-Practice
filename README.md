@@ -26,6 +26,7 @@ My daily DSA solutions (C++)
 | [0085-maximal-rectangle](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0088-merge-sorted-array) |
 | [0130-surrounded-regions](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0130-surrounded-regions) |
+| [0134-gas-station](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0162-find-peak-element) |
@@ -429,6 +430,7 @@ My daily DSA solutions (C++)
 ## Greedy
 |  |
 | ------- |
+| [0134-gas-station](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0134-gas-station) |
 | [0409-longest-palindrome](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0409-longest-palindrome) |
 | [0561-array-partition](https://github.com/pranjal-glitch/DSA-Practice/tree/master/0561-array-partition) |
 | [1323-maximum-69-number](https://github.com/pranjal-glitch/DSA-Practice/tree/master/1323-maximum-69-number) |
